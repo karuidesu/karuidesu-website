@@ -70,13 +70,25 @@ export default function Skills() {
                   </li>
                   <li className="flex items-start gap-3">
                     <i className='bx bx-check-circle text-brand-500 mt-1 text-lg shrink-0'></i>
-                    <div>
+                    <div className="flex-1">
                       <strong className="block text-white font-semibold">{t("skills.cert3")}</strong>
-                      <span className="text-sm text-slate-400 font-light block mb-2">{t("skills.cert3_desc")}</span>
+                      <span className="text-sm text-slate-400 font-light block mb-3">{t("skills.cert3_desc")}</span>
                       {/* Relevant Coursework */}
-                      <p className="text-sm text-brand-200/95 leading-relaxed bg-brand-950/60 p-3.5 rounded-xl border border-brand-800/40 mt-2">
-                        {t("skills.cert3_courses")}
-                      </p>
+                      <div className="bg-brand-950/40 p-3 rounded-xl border border-brand-800/30">
+                        <span className="text-xs font-semibold uppercase tracking-wider text-brand-400 block mb-2">
+                          {t("skills.cert3_courses_label")} :
+                        </span>
+                        <div className="flex flex-wrap gap-1.5">
+                          {t("skills.cert3_courses").split(" • ").map((course, i) => (
+                            <span
+                              key={i}
+                              className="px-2.5 py-1 bg-slate-800/80 text-slate-200 text-xs rounded-lg border border-slate-700/60 font-light"
+                            >
+                              {course}
+                            </span>
+                          ))}
+                        </div>
+                      </div>
                     </div>
                   </li>
                 </ul>
@@ -132,7 +144,7 @@ export default function Skills() {
                 </div>
 
                 <div className="flex flex-wrap gap-2.5">
-                  {["PostgreSQL", "MySQL", "Camunda", "Docker", "Git"].map((tool) => (
+                  {["PostgreSQL", "MySQL", "Camunda", "Docker", "Postman", "Git"].map((tool) => (
                     <span
                       key={tool}
                       className="px-4 py-2 rounded-xl bg-slate-950/70 border border-slate-800 text-slate-200 text-sm font-medium hover:text-white hover:border-emerald-500/50 hover:bg-slate-900/90 hover:scale-105 hover:shadow-[0_0_12px_rgba(16,185,129,0.25)] transition-all duration-200 cursor-default"

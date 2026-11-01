@@ -166,7 +166,7 @@ export const VOLUNTEERING = [
       fr: "Bénévole",
       en: "Volunteer"
     },
-    organization: "UJPOD",
+    organization: "ONG UJPOD",
     date: {
       fr: "Aujourd'hui",
       en: "Present"

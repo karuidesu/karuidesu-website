@@ -12,11 +12,11 @@ export default function Home() {
   return (
     <section
       id="home"
-      className="min-h-screen py-12 md:py-0 px-[5%] md:px-[9%] flex items-center justify-center bg-transparent relative overflow-hidden"
+      className="min-h-screen pt-20 md:pt-0 py-12 md:py-0 px-[5%] md:px-[9%] flex items-center justify-center bg-transparent relative overflow-hidden"
     >
       <div className="absolute top-1/4 left-[8%] w-96 h-96 bg-brand-400/10 rounded-full blur-3xl animate-pulse-glow pointer-events-none"></div>
 
-      <div className="max-w-6xl mx-auto w-full flex flex-col md:flex-row items-center justify-center gap-8 md:gap-12 lg:gap-16 z-10">
+      <div className="max-w-6xl mx-auto w-full flex flex-col md:flex-row items-center justify-center gap-12 md:gap-16 lg:gap-24 z-10">
         {/* Content on the Left with immediate entrance animation */}
         <motion.div
           initial={{ opacity: 0, x: -30 }}
@@ -44,7 +44,7 @@ export default function Home() {
 
           <div className="flex flex-wrap gap-4 justify-center md:justify-start">
             <Link
-              href="/projects"
+              href="/#projects"
               className="inline-flex items-center justify-center px-7 py-3.5 md:px-8 md:py-4 bg-brand-600 text-white font-semibold rounded-full shadow-lg shadow-brand-500/30 hover:bg-brand-700 hover:-translate-y-1 transition-all duration-300"
             >
               {t("home.cta")}
@@ -72,6 +72,9 @@ export default function Home() {
               <div className="absolute inset-0 border-4 border-brand-600 rounded-3xl opacity-0 group-hover:opacity-100 transition-opacity duration-500 z-10 pointer-events-none"></div>
               <img src="/assets/me.jpg" alt="Kekeli Diane ADONSOU" className="w-full h-full object-cover object-top" />
             </div>
+            <span className="mt-4 text-xs sm:text-sm font-serif italic text-slate-400 tracking-wider opacity-80 hover:opacity-100 transition-opacity select-none">
+              Veni, vidi, vici.
+            </span>
           </div>
         </motion.div>
       </div>
