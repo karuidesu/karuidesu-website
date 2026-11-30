@@ -2,7 +2,7 @@ export const VOLUNTEERING = [
   {
     id: 1,
     role: {
-      fr: "Communication Manager",
+      fr: "Responsable communication",
       en: "Communication Manager"
     },
     organization: "Cloud Native Community Group Lomé",
@@ -27,20 +27,20 @@ export const VOLUNTEERING = [
       en: "Aug 2023 - Present"
     },
     description: {
-      fr: "Contribution à l’organisation d'événements majeurs : IWD, DevFest, Google I/O Extended.\n• Coordination des bénévoles\n• Préparation du lieu de l’événement\n• Gestion du matériel\n• Accueil et accompagnement des participants",
-      en: "Contribution to the organization of major events: IWD, DevFest, Google I/O Extended.\n• Volunteer coordination\n• Event venue preparation\n• Equipment management\n• Welcoming and assisting participants"
+      fr: "Contribution à l’organisation d'événements majeurs : IWD, DevFest, Google I/O Extended.\n• Coordination des bénévoles\n• Préparation du lieu de l’événement\n• Gestion du matériel\n• Accueil et accompagnement des participants\n• Formatrice aux outils numériques, IT Support et digitalisation lors des programmes de formation",
+      en: "Contribution to the organization of major events: IWD, DevFest, Google I/O Extended.\n• Volunteer coordination\n• Event venue preparation\n• Equipment management\n• Welcoming and assisting participants\n• Digital tools, IT support, and digitalization trainer during training programs"
     }
   },
   {
     id: 3,
     role: {
-      fr: "Community Manager",
+      fr: "Animatrice de communauté",
       en: "Community Manager"
     },
     organization: "GDG on Campus Université de Lomé",
     date: {
-      fr: "Aujourd'hui",
-      en: "Present"
+      fr: "2024 - 2025",
+      en: "2024 - 2025"
     },
     description: {
       fr: "• Création et publication de contenus\n• Relais des annonces officielles du GDG on Campus\n• Engagement et croissance de la communauté",
@@ -83,8 +83,8 @@ export const VOLUNTEERING = [
   {
     id: 6,
     role: {
-      fr: "Volunteer Staff",
-      en: "Volunteer Staff"
+      fr: "Bénévole",
+      en: "Volunteer"
     },
     organization: "TDEV",
     date: {
@@ -147,8 +147,8 @@ export const VOLUNTEERING = [
   {
     id: 10,
     role: {
-      fr: "Responsable projets et community manager",
-      en: "Project and community manager"
+      fr: "Responsable projets et animatrice de communauté",
+      en: "Project and Community Manager"
     },
     organization: "ASSOCIATION VICE TOGO",
     date: {

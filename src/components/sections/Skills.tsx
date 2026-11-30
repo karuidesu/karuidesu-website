@@ -29,7 +29,7 @@ export default function Skills() {
               <div>
                 <div className="flex flex-col sm:flex-row justify-between sm:items-center gap-4 mb-6">
                   <div className="text-brand-400 font-medium flex items-center">
-                    <i className='bx bx-building-house mr-2 text-xl'></i>{mainExp.company}
+                    <i className='bx bx-building-house mr-2 text-xl'></i>{typeof mainExp.company === 'string' ? mainExp.company : mainExp.company[lang as 'fr' | 'en']}
                   </div>
                   <span className="inline-block text-xs font-medium text-brand-400 bg-brand-900/30 px-3 py-1.5 rounded-full border border-brand-800/30 text-center">
                     {mainExp.date[lang as 'fr' | 'en']}

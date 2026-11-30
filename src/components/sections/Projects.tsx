@@ -30,7 +30,7 @@ export default function Projects() {
       id: "p3",
       titleKey: "projects.p3.title",
       descKey: "projects.p3.desc",
-      image: "/assets/projects/kesinonou.jpeg",
+      image: "/assets/projects/nutifafa.jpeg",
       link: "https://github.com/karuidesu/inheritage-management-api",
     },
     {

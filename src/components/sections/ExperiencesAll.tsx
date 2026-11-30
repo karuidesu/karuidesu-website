@@ -31,7 +31,7 @@ export default function ExperiencesAll() {
                 
                 <div className="flex flex-col sm:flex-row justify-between sm:items-center gap-4 mb-6">
                   <div className="text-brand-400 font-medium flex items-center">
-                    <i className='bx bx-building-house mr-2 text-xl'></i>{exp.company}
+                    <i className='bx bx-building-house mr-2 text-xl'></i>{typeof exp.company === 'string' ? exp.company : exp.company[lang as 'fr' | 'en']}
                   </div>
                   <span className="inline-block text-xs font-semibold uppercase tracking-wider text-brand-600 bg-brand-900/30 px-3 py-1.5 rounded-full border border-brand-800/30 text-center">
                     {exp.date[lang as 'fr' | 'en']}

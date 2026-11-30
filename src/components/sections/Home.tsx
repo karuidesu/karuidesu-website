@@ -12,7 +12,7 @@ export default function Home() {
   return (
     <section
       id="home"
-      className="min-h-screen pt-20 md:pt-0 py-12 md:py-0 px-[5%] md:px-[9%] flex items-center justify-center bg-transparent relative overflow-hidden"
+      className="min-h-screen pt-24 md:pt-28 pb-12 md:pb-16 px-[5%] md:px-[9%] flex items-center justify-center bg-transparent relative overflow-hidden"
     >
       <div className="absolute top-1/4 left-[8%] w-96 h-96 bg-brand-400/10 rounded-full blur-3xl animate-pulse-glow pointer-events-none"></div>
 

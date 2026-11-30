@@ -16,7 +16,8 @@ const logos = [
   "/assets/logos/all-for-change_logo.jpg",
   "/assets/logos/pma_logo.png",
   "/assets/logos/solidarite-afrique_logo.jpg",
-  "/assets/logos/tcd_logo.jpg"
+  "/assets/logos/tcd_logo.jpg",
+  "/assets/logos/amazing-girl-tech_logo.jpg"
 ];
 
 const LOGO_SIZE = 80; // w-20 h-20 is 80px
